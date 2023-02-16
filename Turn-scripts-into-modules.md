@@ -16,7 +16,7 @@ ise $profile
 ```
 See more detail about Powershell profile here: [Setting-up-the-Powershell-profile](https://github.com/tvs-dk/Notes-for-Powershell/wiki/Setting-up-the-Powershell-profile)
 
-### Insert this line in your Powershell profile
+### Insert this line in your Powershell profile and save the profile
 ```Powershell
 # Import my own script as a module
 Import-Module .\calendar.ps1

@@ -2,10 +2,9 @@ Put your script into a function. The name of the function in this example is "Ge
 
 ```
 function Get-Cal {
-#put script here script
+#put your script here 
 }
 ```
-
 and save this script in your user folder as a .ps1
 ```
 C:\Users\your-user-name>

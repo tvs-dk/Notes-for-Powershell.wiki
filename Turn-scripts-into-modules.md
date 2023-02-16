@@ -10,7 +10,7 @@ function Get-Cal {
 C:\Users\your-user-name>
 ```
 ### then insert your script as a module in your Powershell profile. 
-```
+```Powershell
 # Open your Powershell Profile
 ise $profile
 ```

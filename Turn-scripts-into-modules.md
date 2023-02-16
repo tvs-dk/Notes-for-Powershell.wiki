@@ -1,4 +1,4 @@
-Put your script into a function. The name of the function in this example is "Get-Cal"
+### Put your script into a function. The name of the function in this example is "Get-Cal"
 
 ```Powershell
 function Get-Cal {

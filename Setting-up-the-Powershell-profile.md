@@ -8,3 +8,24 @@
 ```
 test-path $profile
 ```
+
+* If the command returns "True," it means you have a profile, and you can proceed to Step 3. If it returns "False," you'll need to create a new profile.
+* To edit your profile, enter the following command in the PowerShell console:
+```ise $profile```
+*This will open your profile in Notepad. You can add any PowerShell commands you want to run every time PowerShell starts up. For example, you can set your import my outlook-quick-add script and change the font color:
+
+```
+#Import the outlook-quick-add script
+Import-Module .\calendar.ps1
+
+
+
+# Style default PowerShell Console
+$shell = $Host.UI.RawUI
+
+$shell.WindowTitle= "PS"
+
+$shell.BackgroundColor = "Black"
+$shell.ForegroundColor = "White"
+
+```

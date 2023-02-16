@@ -5,11 +5,11 @@ function Get-Cal {
 #put your script here 
 }
 ```
-### and save this script in your user folder as a .ps1
+### then save this script in your user folder as a .ps1
 ```
 C:\Users\your-user-name>
 ```
-### and load the script as a module in your Powershell profile. See how to do that here: [Setting-up-the-Powershell-profile](https://github.com/tvs-dk/Notes-for-Powershell/wiki/Setting-up-the-Powershell-profile)
+### then insert your script as a module in your Powershell profile. See how to do that here: [Setting-up-the-Powershell-profile](https://github.com/tvs-dk/Notes-for-Powershell/wiki/Setting-up-the-Powershell-profile)
 
 ### Insert this line in your Powershell profile
 ```Powershell

@@ -2,18 +2,18 @@ It is useful to set up a Powershell profile such that scripts that are often use
 There is a good guide in this [link](https://lazyadmin.nl/powershell/powershell-profile/) but the essential stuff is covered here:
 
 * First step is to see if there is already a profile
-```
+```Powershell
 test-path $profile
 ```
 
 * If the command returns "True," it means you have a profile, and you can proceed to Step 3. If it returns "False," you'll need to create a new profile.
 * To edit your profile, enter the following command in the PowerShell console:
-```
+```Powershell
 ise $profile
 ```
 *This will open your profile in Notepad. You can add any PowerShell commands you want to run every time PowerShell starts up. For example, you can set your import my [quick-add-outlook script](https://github.com/tvs-dk/quick-add-outlook) and change the font color:
 
-```
+```Powershell
 #Import the outlook-quick-add script
 Import-Module .\calendar.ps1
 

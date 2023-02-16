@@ -14,7 +14,7 @@ test-path $profile
 ```
 ise $profile
 ```
-*This will open your profile in Notepad. You can add any PowerShell commands you want to run every time PowerShell starts up. For example, you can set your import my outlook-quick-add script and change the font color:
+*This will open your profile in Notepad. You can add any PowerShell commands you want to run every time PowerShell starts up. For example, you can set your import my [quick-add-outlook](https://github.com/tvs-dk/quick-add-outlook) and change the font color:
 
 ```
 #Import the outlook-quick-add script

@@ -5,7 +5,7 @@ function Get-Cal {
 #put your script here 
 }
 ```
-and save this script in your user folder as a .ps1
+* and save this script in your user folder as a .ps1
 ```
 C:\Users\your-user-name>
 ```

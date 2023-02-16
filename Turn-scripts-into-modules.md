@@ -1,11 +1,11 @@
-### Put your script into a function. The name of the function in this example is "Get-Cal"
+### Put your script into a function. The name of the function in this example is "Get-Myscript"
 
 ```Powershell
 function Get-Cal {
 #put your script here 
 }
 ```
-### then save this script in your user folder as a .ps1
+### then save this script in your user folder as myscript.ps1
 ```
 C:\Users\your-user-name>
 ```
@@ -19,9 +19,9 @@ See more detail about Powershell profile here: [Setting-up-the-Powershell-profil
 ### Insert this line in your Powershell profile and save the profile
 ```Powershell
 # Import my own script as a module
-Import-Module .\calendar.ps1
+Import-Module .\myscript.ps1
 ```
 ### Then you can always load the script in a new Powershell window with the command:
 ```Powershell
-Get-Cal
+Get-Myscript
 ```

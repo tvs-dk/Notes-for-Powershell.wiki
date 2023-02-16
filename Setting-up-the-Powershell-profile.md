@@ -20,8 +20,6 @@ ise $profile
 #Import the outlook-quick-add script
 Import-Module .\calendar.ps1
 
-
-
 # Style default PowerShell Console
 $shell = $Host.UI.RawUI
 

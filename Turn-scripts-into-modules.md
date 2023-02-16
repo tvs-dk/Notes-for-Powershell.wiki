@@ -1,6 +1,6 @@
 Put your script into a function. The name of the function in this example is "Get-Cal"
 
-```
+```Powershell
 function Get-Cal {
 #put your script here 
 }

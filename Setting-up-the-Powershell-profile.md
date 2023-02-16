@@ -1,5 +1,5 @@
 ## It is useful to set up a Powershell profile such that scripts that are often used are automatically imported upon opening a Powershell window
-### There is a good guide in this [link](https://lazyadmin.nl/powershell/powershell-profile/)
+### There is a good guide in this [link](https://lazyadmin.nl/powershell/powershell-profile/) but the essential stuff is covered in the following:
 
 * First step is to see if there is already a profile
 ```

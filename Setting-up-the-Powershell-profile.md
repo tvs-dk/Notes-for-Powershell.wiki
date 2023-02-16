@@ -26,4 +26,4 @@ $shell.BackgroundColor = "Black"
 $shell.ForegroundColor = "White"
 
 ```
-*Save the profile and test if it works by opening a new Powershell window and see if the commands in the profile run automatically.
+* Save the profile and test if it works by opening a new Powershell window and see if the commands in the profile run automatically.

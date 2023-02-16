@@ -11,7 +11,7 @@ C:\Users\your-user-name>
 ```
 and load the script as a module in your Powershell profile. See how to do that here: [Setting-up-the-Powershell-profile](https://github.com/tvs-dk/Notes-for-Powershell/wiki/Setting-up-the-Powershell-profile)
 
-###Insert this line in your Powershell profile
+### Insert this line in your Powershell profile
 ```Powershell
 #Import my own script as a module
 Import-Module .\calendar.ps1

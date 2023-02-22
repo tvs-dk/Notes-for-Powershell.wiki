@@ -6,7 +6,12 @@ There is a good guide in this [link](https://lazyadmin.nl/powershell/powershell-
 test-path $profile
 ```
 
-* If the command returns "True," it means you have a profile, and you can proceed to Step 3. If it returns "False," you'll need to create a new profile.
+* If the command returns "True," it means you have a profile, and you can proceed to next step. If it returns "False," you'll need to create a new profile.
+
+```
+New-Item -Path $profile -Type File -Force
+```
+
 * To edit your profile, enter the following command in the PowerShell console:
 ```Powershell
 ise $profile
